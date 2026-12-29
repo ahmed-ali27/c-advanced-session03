@@ -1,0 +1,16 @@
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\bin\Debug\net10.0\StudentGrade.exe
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\bin\Debug\net10.0\StudentGrade.deps.json
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\bin\Debug\net10.0\StudentGrade.runtimeconfig.json
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\bin\Debug\net10.0\StudentGrade.runtimeconfig.dev.json
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\bin\Debug\net10.0\StudentGrade.dll
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\bin\Debug\net10.0\StudentGrade.pdb
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\obj\Debug\net10.0\StudentGrade.GeneratedMSBuildEditorConfig.editorconfig
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\obj\Debug\net10.0\StudentGrade.AssemblyInfoInputs.cache
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\obj\Debug\net10.0\StudentGrade.AssemblyInfo.cs
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\obj\Debug\net10.0\StudentGrade.csproj.CoreCompileInputs.cache
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\obj\Debug\net10.0\StudentGrade.dll
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\obj\Debug\net10.0\refint\StudentGrade.dll
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\obj\Debug\net10.0\StudentGrade.pdb
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\obj\Debug\net10.0\StudentGrade.genruntimeconfig.cache
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\obj\Debug\net10.0\ref\StudentGrade.dll
+F:\cSharp\Projects\StudentGradeManager\StudentGrade\obj\Debug\net10.0\StudentG.5B98FC30.Up2Date
